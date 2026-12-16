@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f1e9">
+  <meta name="description" content="马昊然（M1r4th0R）的个人作品集：AI 应用、Agent、模型评测与工程项目。正在寻找实习机会。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="M1r4th0R — AI 应用与工程实践">
+  <meta property="og:description" content="把 AI 放进真实流程，也把实验结果和限制说清楚。">
+  <meta property="og:url" content="https://leruo212.github.io/portfolio/">
+  <title>M1r4th0R — AI 应用与工程实践</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip">跳到正文</a>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="M1r4th0R home"><span class="brand-mark">m<span>.</span></span><span>M1r4th0R</span></a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#work" data-copy="navWork">项目</a>
+        <a href="#experience" data-copy="navExperience">经历</a>
+        <a href="#about" data-copy="navAbout">关于</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+        <a class="nav-contact" href="mailto:m4rh0zen@foxmail.com?subject=%E5%AE%9E%E4%B9%A0%E4%BA%A4%E6%B5%81%20-%20M1r4th0R" data-copy="navContact">联系我 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <div class="availability"><span class="availability-dot"></span><span data-copy="availability">正在寻找实习 · 重庆 / 远程</span></div>
+          <p class="overline" data-copy="heroOverline">AI 应用 · Agent · 模型评测</p>
+          <h1 data-copy="heroTitle">让 AI 进入真实流程，<br>也把结果讲清楚。</h1>
+          <p class="hero-intro" data-copy="heroIntro">我是马昊然，计算机科学背景。做过缺陷检测模型的训练与评测，也从需求出发搭建过浏览器工具和数据核对程序。我在找 AI 应用、Agent 或大模型评测方向的实习。</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#work"><span data-copy="heroProjects">看看我做过的项目</span><span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://github.com/Leruo212" target="_blank" rel="noreferrer"><span data-copy="heroGithub">GitHub 主页</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span data-copy="heroCity">中国 · 重庆</span><span class="meta-divider"></span><span data-copy="heroDegree">江南大学 · 计算机科学与技术</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="从需求到验证的工作流程示意图">
+          <div class="art-topline"><span data-copy="artLabel">FIELD NOTES / 01</span><span>2026</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="art-core"><span class="core-kicker" data-copy="artCoreKicker">从问题开始</span><strong>AI<span>→</span>Use</strong><span class="core-caption" data-copy="artCoreCaption">先跑通，再验证</span></div>
+          <div class="art-note note-a"><span class="note-index">01</span><span data-copy="artNoteOne">定义问题</span></div>
+          <div class="art-note note-b"><span class="note-index">02</span><span data-copy="artNoteTwo">构建工具</span></div>
+          <div class="art-note note-c"><span class="note-index">03</span><span data-copy="artNoteThree">复盘结果</span></div>
+          <div class="art-footer"><span data-copy="artFooter">从业务问题到可验证的交付</span><span class="art-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="关注方向">
+        <span data-copy="tickerOne">AI 应用</span><i></i><span data-copy="tickerTwo">Agent 工程</span><i></i><span data-copy="tickerThree">模型评测</span><i></i><span data-copy="tickerFour">真实业务流程</span>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <div><p class="overline" data-copy="workOverline">SELECTED WORK / 01—06</p><h2 data-copy="workTitle">把问题做成可用的东西。</h2></div>
+          <p data-copy="workIntro">项目里既有可以直接试用的小工具，也有记录实验成败的研究仓库。每个结果都附上适用范围。</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-feature">
+            <div class="project-visual visual-route" aria-hidden="true">
+              <div class="visual-label"><span>EV RANGE / TRIP MODEL</span><span>01</span></div>
+              <svg class="route-chart" viewBox="0 0 620 190" role="presentation">
+                <defs><linearGradient id="routeFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9f04a" stop-opacity=".42"/><stop offset="1" stop-color="#c9f04a" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 146 C46 132 54 139 88 120 S140 116 174 133 S221 108 258 111 S301 78 335 96 S378 75 405 82 S451 44 483 62 S535 24 560 39 S595 16 620 12 L620 190 L0 190Z" fill="url(#routeFill)"/>
+                <path d="M0 146 C46 132 54 139 88 120 S140 116 174 133 S221 108 258 111 S301 78 335 96 S378 75 405 82 S451 44 483 62 S535 24 560 39 S595 16 620 12" fill="none" stroke="#c9f04a" stroke-width="3"/>
+                <path d="M0 166H620M0 126H620M0 86H620M0 46H620" stroke="white" stroke-opacity=".12" stroke-dasharray="4 8"/>
+                <circle cx="560" cy="39" r="5" fill="#f07a4b"/><circle cx="620" cy="12" r="5" fill="#f07a4b"/>
+              </svg>
+              <div class="route-stats"><span><b>199.7</b><small data-copy="routeKm">公里路线</small></span><span><b>+1,730m</b><small data-copy="routeClimb">累计爬升</small></span><span><b>10.6 kWh</b><small data-copy="routeEnergy">示例上坡能耗</small></span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="evType">个人工具 · 能耗估算</span><span>JavaScript</span></div>
+              <h3>EV Range <span class="project-cn" data-copy="evName">电车真实续航参谋</span></h3>
+              <p data-copy="evDesc">把路线海拔、天气、载重和空调纳入估算，分开计算上坡消耗与下坡回收。示例数据来自重庆到仙女山路线，结果是模型估算，不是实车测试。</p>
+              <div class="project-links"><a href="https://leruo212.github.io/ev-range-agent/" target="_blank" rel="noreferrer"><span data-copy="liveDemo">在线体验</span><span>↗</span></a><a href="https://github.com/Leruo212/ev-range-agent" target="_blank" rel="noreferrer"><span data-copy="sourceCode">源代码</span><span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card project-feature">
+            <div class="project-visual visual-audit" aria-hidden="true">
+              <div class="visual-label"><span>MERGE AUDIT / DEMO RUN</span><span>02</span></div>
+              <div class="audit-title"><span data-copy="auditInput">10 份输入表</span><span class="audit-arrow">→</span><span data-copy="auditOutput">1 份可追溯结果</span></div>
+              <div class="audit-bars"><div><span data-copy="accepted">接纳</span><i><b style="width:89.6%"></b></i><strong>112</strong></div><div><span data-copy="duplicate">重复</span><i><b style="width:22%;background:#f2a56d"></b></i><strong>3</strong></div><div><span data-copy="review">复核</span><i><b style="width:56%;background:#8ba9ff"></b></i><strong>10</strong></div></div>
+              <div class="audit-foot"><span>125 <small data-copy="auditRows">条模拟订单行</small></span><span class="audit-stamp" data-copy="auditStamp">逐行回查来源</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="auditType">数据质量 · 可追溯合并</span><span>Node.js</span></div>
+              <h3>Excel Merge Audit <span class="project-cn" data-copy="auditName">订单合并与核对</span></h3>
+              <p data-copy="auditDesc">合并多份订单表时去重、校验字段并隔离冲突；每行保留原文件、工作表和行号。页面数字来自虚构数据集，异常行不会被悄悄丢弃。</p>
+              <div class="project-links"><a href="https://github.com/Leruo212/excel-merge-audit/blob/main/assets/report-desktop.png" target="_blank" rel="noreferrer"><span data-copy="viewReport">查看示例报告</span><span>↗</span></a><a href="https://github.com/Leruo212/excel-merge-audit" target="_blank" rel="noreferrer"><span data-copy="sourceCode">源代码</span><span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-share" aria-hidden="true">
+              <div class="visual-label"><span>SCREENSHARE / WEBRTC</span><span>03</span></div>
+              <div class="share-flow"><div class="browser-tile"><span class="browser-dots">● ● ●</span><strong>HOST</strong><small data-copy="shareScreen">选择屏幕</small></div><div class="connection"><span>room link</span><i></i><i></i><i></i><b>↗</b></div><div class="browser-tile tile-view"><span class="browser-dots">● ● ●</span><strong>VIEWER</strong><small data-copy="watchLive">实时观看</small></div></div>
+              <div class="visual-caption" data-copy="shareCaption">浏览器 · 一间房 · 一位观看者</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="shareType">WebRTC · 实时协作</span><span>JavaScript</span></div>
+              <h3>ScreenShare P2P</h3>
+              <p data-copy="shareDesc">通过房间链接在桌面浏览器分享屏幕、窗口或标签页。媒体优先尝试直连，也配置了 TURN 中继；连接能力依赖双方网络与公共服务。</p>
+              <div class="project-links"><a href="https://leruo212.github.io/screenshare-p2p/screenshare.html" target="_blank" rel="noreferrer"><span data-copy="liveDemo">在线体验</span><span>↗</span></a><a href="https://github.com/Leruo212/screenshare-p2p" target="_blank" rel="noreferrer"><span data-copy="sourceCode">源代码</span><span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-quant" aria-hidden="true">
+              <div class="visual-label"><span>QUANT RESEARCH / BASELINES</span><span>04</span></div>
+              <div class="quant-legend"><span><i class="legend-green"></i><b data-copy="momentum">动量策略</b> 6.50%</span><span><i class="legend-orange"></i><b data-copy="equalWeight">等权持有</b> 28.46%</span></div>
+              <div class="quant-chart"><div class="chart-grid"></div><svg viewBox="0 0 440 142" role="presentation"><path d="M0 113 C28 102 36 95 62 105 S95 87 116 99 S153 78 176 88 S205 67 228 79 S257 50 281 65 S304 46 330 55 S363 33 386 39 S417 19 440 10" fill="none" stroke="#f07a4b" stroke-width="3"/><path d="M0 123 C33 118 45 110 68 115 S100 107 125 111 S154 96 180 104 S205 92 232 100 S265 84 285 91 S317 76 340 81 S369 68 394 72 S421 63 440 58" fill="none" stroke="#c9f04a" stroke-width="3"/></svg></div>
+              <div class="quant-note" data-copy="quantNote">对照基准，避免只看策略收益</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="quantType">量化研究 · 评测与基准</span><span>Python · PyTorch</span></div>
+              <h3>Stock Quant Agent</h3>
+              <p data-copy="quantDesc">把策略回测、预测模型评测和大模型前向记录分开看。2023–24 动量回测年化 6.50%，低于同一股票池等权持有的 28.46%；股票池含幸存者偏差。</p>
+              <div class="project-links"><a href="https://leruo212.github.io/stock-quant-agent/" target="_blank" rel="noreferrer"><span data-copy="viewDashboard">查看研究页面</span><span>↗</span></a><a href="https://github.com/Leruo212/stock-quant-agent" target="_blank" rel="noreferrer"><span data-copy="sourceCode">源代码</span><span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual visual-dna" aria-hidden="true">
+              <div class="visual-label"><span>DNA SSL / DEBUGGING</span><span>05</span></div>
+              <div class="dna-sequence"><span>A</span><span>C</span><span>G</span><span>T</span><span>A</span><span>G</span><span>C</span><span>T</span><span>G</span><span>A</span><span>C</span><span>T</span></div>
+              <div class="dna-result"><strong>23.57<span>%</span><b>→</b>68.25<span>%</span></strong><small data-copy="dnaMetric">一次模拟验证结果</small></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="dnaType">机器学习 · 失败排查</span><span>PyTorch</span></div>
+              <h3>DNA Self-Supervised Learning</h3>
+              <p data-copy="dnaDesc">从接近随机水平的模拟序列分类开始，比较逻辑回归基线并排查分类头。68.25% 是单次验证结果；数据规模小、只有一个随机种子，不能外推到真实序列。</p>
+              <div class="project-links"><a href="https://github.com/Leruo212/dna-ssl-project" target="_blank" rel="noreferrer"><span data-copy="readExperiment">阅读实验记录</span><span>↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card project-compact">
+            <div class="project-visual visual-kinship" aria-hidden="true">
+              <div class="visual-label"><span>KINSHIP LOOKUP / RELATION PATH</span><span>06</span></div>
+              <div class="kinship-path"><span data-copy="father">父亲</span><b>→</b><span data-copy="elderBrother">哥哥</span><b>=</b><strong data-copy="uncle">大伯</strong></div>
+              <div class="kinship-caption" data-copy="kinshipCaption">由关系路径查找常见中文称呼</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span data-copy="kinshipType">实用工具 · 关系查询</span><span>Python</span></div>
+              <h3 data-copy="kinshipName">中文亲戚称呼计算器</h3>
+              <p data-copy="kinshipDesc">按关系路径查询亲属称呼，也可搜索或按辈分浏览。查询依赖内置关系表，未覆盖的路径会明确返回未知。</p>
+              <div class="project-links"><a href="https://github.com/Leruo212/chinese-relative-title-calculator" target="_blank" rel="noreferrer"><span data-copy="sourceCode">源代码</span><span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-heading">
+          <div><p class="overline" data-copy="experienceOverline">FIELD EXPERIENCE / 2026</p><h2 data-copy="experienceTitle">在产线问题里做模型。</h2></div>
+          <p data-copy="experienceIntro">从数据和标注口径开始，和业务团队一起确认模型结果怎样进入实际流程。</p>
+        </div>
+        <article class="experience-card">
+          <div class="experience-date"><span>2026.08 — 2026.10</span><span data-copy="experienceLocation">重庆 · 京东方 B8 Array</span></div>
+          <div class="experience-main">
+            <div class="experience-title-row"><div><p class="overline" data-copy="experienceTeam">TEST SECTION · AI ALGORITHM</p><h3 data-copy="experienceRole">AI 算法工程师</h3></div><span class="experience-index">CASE / 01</span></div>
+            <p data-copy="experienceDesc">参与电子纸与氧化物 DGS 缺陷检测工作：整理数据集、制定标注规范，开展 YOLO 训练、调优与评测，协助设定阈值并跟进模型维护；与产线和算法同事对齐问题口径。</p>
+            <div class="experience-metrics"><div><strong>92%</strong><span data-copy="metricAuto">团队产线自动判定占比</span></div><div><strong>60% <i>→</i> 8%</strong><span data-copy="metricReview">人工复判比例（团队产线结果）</span></div></div>
+            <p class="experience-footnote" data-copy="experienceNote">以上是团队整体产线指标，不等同于个人产出、单个模型准确率或良率提升。</p>
+          </div>
+        </article>
+        <article class="secondary-experience">
+          <span class="secondary-date">2024.07 — 2024.10</span><strong data-copy="secondaryRole">浪潮通信技术 · 测试工程师实习</strong><p data-copy="secondaryDesc">参与客户端与服务端测试、需求对齐和交付沟通。</p><a href="https://github.com/Leruo212/boe-growth-agent" target="_blank" rel="noreferrer"><span data-copy="boePrototype">另有工作记录助手个人原型</span><span>↗</span></a>
+        </article>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-intro">
+          <p class="overline" data-copy="aboutOverline">ABOUT / HOW I THINK</p>
+          <h2 data-copy="aboutTitle">先问结果要给谁用，<br>再决定技术怎么做。</h2>
+        </div>
+        <div class="about-content">
+          <p data-copy="aboutText">我是江南大学计算机科学与技术专业毕业生。比起把模型指标单独拿出来，我更关心数据怎么来、边界怎么定、结果能否被使用者理解，以及失败时能不能定位原因。</p>
+          <div class="about-points">
+            <div><span>01</span><p data-copy="aboutPointOne">把业务问题拆成能验证的输入、输出和评价标准。</p></div>
+            <div><span>02</span><p data-copy="aboutPointTwo">做完原型后，也记录限制、异常和下一步验证。</p></div>
+            <div><span>03</span><p data-copy="aboutPointThree">能把技术判断整理成跨团队能继续行动的信息。</p></div>
+          </div>
+          <div class="skill-tags" aria-label="技术方向"><span>Python</span><span>TypeScript / JavaScript</span><span>PyTorch</span><span>YOLO</span><span>RAG · MCP</span><span>LLM Evaluation</span><span>WebRTC</span><span>SQL</span></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div><p class="overline" data-copy="contactOverline">OPEN TO INTERNSHIP</p><h2 data-copy="contactTitle">有合适的实习机会？<br>我们聊聊。</h2></div>
+        <a class="contact-link" href="mailto:m4rh0zen@foxmail.com?subject=%E5%AE%9E%E4%B9%A0%E4%BA%A4%E6%B5%81%20-%20M1r4th0R"><span data-copy="contactEmail">给我发邮件</span><span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">m<span>.</span></span><span>M1r4th0R</span></a><span data-copy="footerLine">把问题说明白，把结果做扎实。</span><div><a href="https://github.com/Leruo212" target="_blank" rel="noreferrer">GitHub ↗</a><span>© <span id="year">2026</span></span></div></footer>
+  </div>
+</body>
+</html>
