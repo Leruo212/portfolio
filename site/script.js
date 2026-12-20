@@ -1,7 +1,7 @@
 const english = {
   skip: "Skip to content", navWork: "Work", navExperience: "Experience", navAbout: "About", navContact: "Say hello", navProfile: "GitHub profile",
   availability: "Open to internship · Chongqing / Remote", heroOverline: "AI APPLICATIONS · AGENTS · EVALUATION",
-  heroTitle: "Putting AI into real workflows,\nand making the results clear.",
+  heroTitle: "AI at work.\nResults, made clear.",
   heroIntro: "I'm Haoran Ma (M1r4th0R), a computer science graduate. I've trained and evaluated defect-detection models, and built browser tools and data-audit software around practical needs. I'm looking for an internship in AI applications, agents, or LLM evaluation.",
   heroProjects: "Explore selected work", heroGithub: "GitHub profile", heroCity: "Chongqing, China", heroDegree: "Jiangnan University · Computer Science",
   artLabel: "FIELD NOTES / 01", artCoreKicker: "START WITH THE PROBLEM", artCoreCaption: "BUILD, THEN VERIFY", artNoteOne: "Frame the question", artNoteTwo: "Build the tool", artNoteThree: "Review the result", artFooter: "From a business question to a testable deliverable",
