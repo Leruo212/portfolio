@@ -44,3 +44,12 @@ function setLanguage(next) {
 
 toggle.addEventListener("click", () => setLanguage(language === "zh" ? "en" : "zh"));
 document.getElementById("year").textContent = new Date().getFullYear();
+
+if ("IntersectionObserver" in window) {
+  const projectObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      entry.target.classList.toggle("in-view", entry.isIntersecting);
+    }
+  }, { threshold: 0.18 });
+  document.querySelectorAll(".project-card").forEach((card) => projectObserver.observe(card));
+}

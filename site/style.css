@@ -145,6 +145,48 @@ button { color: inherit; font: inherit; }
   .contact-section { display: block; padding: 28px 23px; }.contact-link { margin-top: 24px; width: fit-content; }
   .footer { flex-wrap: wrap; justify-content: space-between; padding: 22px 0; }.footer > span { order: 3; flex-basis: 100%; }
 }
+@keyframes project-arrive {
+  from { opacity: .35; translate: 0 16px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes chart-reveal {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+@keyframes audit-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes connection-travel {
+  0%, 100% { opacity: .3; transform: translateX(-8px); }
+  50% { opacity: 1; transform: translateX(8px); }
+}
+@keyframes sequence-lift {
+  0%, 100% { transform: translateY(0); }
+  45% { transform: translateY(-5px); }
+}
+@keyframes relation-reveal {
+  from { opacity: .25; transform: translateX(-7px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .project-card.in-view { animation: project-arrive .6s ease both; }
+  .in-view .route-chart, .in-view .quant-chart svg { animation: chart-reveal 1.6s ease both; }
+  .in-view .audit-bars i b { transform-origin: left; animation: audit-grow 1.2s ease both; }
+  .in-view .audit-bars > div:nth-child(2) b { animation-delay: .15s; }
+  .in-view .audit-bars > div:nth-child(3) b { animation-delay: .3s; }
+  .in-view .connection i { animation: connection-travel 1.8s ease-in-out infinite; }
+  .in-view .connection i:nth-of-type(2) { animation-delay: .2s; }
+  .in-view .connection i:nth-of-type(3) { animation-delay: .4s; }
+  .in-view .dna-sequence span { animation: sequence-lift 2.4s ease-in-out 2; }
+  .in-view .dna-sequence span:nth-child(3n+2) { animation-delay: .2s; }
+  .in-view .dna-sequence span:nth-child(3n) { animation-delay: .4s; }
+  .in-view .kinship-path > * { animation: relation-reveal .7s ease both; }
+  .in-view .kinship-path > :nth-child(2) { animation-delay: .15s; }
+  .in-view .kinship-path > :nth-child(3) { animation-delay: .3s; }
+  .in-view .kinship-path > :nth-child(4) { animation-delay: .45s; }
+  .in-view .kinship-path > :nth-child(5) { animation-delay: .6s; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
